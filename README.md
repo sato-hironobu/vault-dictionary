@@ -13,6 +13,7 @@ the sentence where I found it. Words link to each other and to the book, so Obsi
 | `sources/` | One file per book |
 | `MOC.md` | A–Z index of all words (generated) |
 | `manage.py` | Helper script |
+| `docs/` | Notes and lessons on CI/CD, practiced on this repository ([docs/README.md](docs/README.md)) |
 
 ## Usage
 
